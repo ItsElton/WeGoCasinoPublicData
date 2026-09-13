@@ -19,8 +19,8 @@
   	],
 
 	"builds": {
-		"min_build": 33,
-		"min_admin_build": 33,
+		"min_build": 35,
+		"min_admin_build": 35,
 		"revoked": []
 	}
 }
